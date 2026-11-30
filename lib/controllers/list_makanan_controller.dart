@@ -13,6 +13,6 @@ class ListMakananController extends GetxController{
     ListMakananModel(namaMakanan: "Rendang", hargaMakanan: 25000, deskripsiMakanan: "Rendang daging sapi dengan bumbu rempah yang kaya", gambarMakanan: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfQZ2LyYsGJf8Aw4Ebd3TKbURx7VwkM4cbVokn1Km4HDWamaxYhGv98QY&s=10" ),
     ListMakananModel(namaMakanan: "Ayam Goreng", hargaMakanan: 18000, deskripsiMakanan: "Ayam goreng dengan bumbu khas Indonesia", gambarMakanan: "https://www.dapurkobe.co.id/wp-content/uploads/ayam-goreng-lengkuas.jpg" ),
     ListMakananModel(namaMakanan: "Soto Ayam", hargaMakanan: 15000, deskripsiMakanan: "Soto ayam dengan kuah bening yang segar", gambarMakanan: "https://www.dapurkobe.co.id/wp-content/uploads/soto-ayam.jpg" ),
-    ListMakananModel(namaMakanan: "Sop Kaki Kambing", hargaMakanan: 30.000, deskripsiMakanan: "Sop kaki kambing dengan bumbu rempah yang kaya", gambarMakanan: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6z945ApMxkwr4xYbk2ZBQwFTRhcsHh3UlqhJ5_J2OQ4_F5uS0SMA032I&s=10" ),
+    ListMakananModel(namaMakanan: "Sop Kaki Kambing", hargaMakanan: 30000, deskripsiMakanan: "Sop kaki kambing dengan bumbu rempah yang kaya", gambarMakanan: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6z945ApMxkwr4xYbk2ZBQwFTRhcsHh3UlqhJ5_J2OQ4_F5uS0SMA032I&s=10" ),
   ].obs;
 } 

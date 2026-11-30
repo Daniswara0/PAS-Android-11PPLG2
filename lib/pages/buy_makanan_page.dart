@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import '../controllers/buy_makanan_controller.dart';
 import '../components/my_button.dart';
+import '../components/my_textfield.dart';
+
 
 class BuyMakananPage extends StatelessWidget {
    BuyMakananPage({super.key});
@@ -106,11 +108,53 @@ class BuyMakananPage extends StatelessWidget {
                 ),
               ),
             ),
-            const SizedBox(height: 12),
+            const Text(
+              "Jumlah Pembelian:",
+              style: TextStyle(fontWeight: FontWeight.bold, fontSize: 16),
+            ),
+            const SizedBox(height: 8),
+            MyTextField(
+              controller: controller.txtJumlah,
+              hintText: 'Masukkan jumlah (contoh: 2)',
+            ),
+            const SizedBox(height: 5),
             MyButton(
               text: "Bayar", 
               onPressed: controller.bayar,
-              )
+              ),
+              const SizedBox(height: 24),
+              Obx(() => controller.isCalculated.value
+                ? Container(
+                    padding: const EdgeInsets.all(16),
+                    decoration: BoxDecoration(
+                      color: Colors.blue.withOpacity(0.1),
+                      borderRadius: BorderRadius.circular(12),
+                      border: Border.all(color: Colors.blue.shade300),
+                    ),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        const Text(
+                          "Rincian Pembayaran",
+                          style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
+                        ),
+                        const Divider(),
+                        Text("Subtotal : Rp ${controller.subtotal.value.toStringAsFixed(0)}",
+                            style: const TextStyle(fontSize: 15)),
+                        const SizedBox(height: 6),
+                        Text("PPN (5%) : Rp ${controller.ppn.value.toStringAsFixed(0)}",
+                            style: const TextStyle(fontSize: 15)),
+                        const SizedBox(height: 6),
+                        const Divider(),
+                        Text(
+                          "Total Bayar : Rp ${controller.totalBayar.value.toStringAsFixed(0)}",
+                          style: const TextStyle(
+                              fontSize: 18, fontWeight: FontWeight.bold, color: Colors.red),
+                        ),
+                      ],
+                    ),
+                  )
+                : const SizedBox.shrink()),
           ],
         ),
       ),
